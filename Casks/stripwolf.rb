@@ -1,13 +1,13 @@
 cask "stripwolf" do
-  version "v1.0.105"
+  version "v1.0.116"
 
   on_intel do
-    sha256 "7a09ce116f574a59f9cfea8d1345f7ae83757db214785d9cbda0f0617c20aa8b"
-    url "https://github.com/dapplo/StripWolf/releases/download/#{version}/StripWolf-macOS-x64-v1.0.105-g7133013.tar.gz"
+    sha256 "3421d2e8123e1106b8cf804c147e32539fac8b7acb48f9e62e54ed3fb9f3a063"
+    url "https://github.com/dapplo/StripWolf/releases/download/#{version}/StripWolf-macOS-x64-v1.0.116-gdedc951.tar.gz"
   end
   on_arm do
-    sha256 "e35fbf8e08015a761a163d73377b884c34b953c55b56db14c3eeb3318e42749e"
-    url "https://github.com/dapplo/StripWolf/releases/download/#{version}/StripWolf-macOS-arm64-v1.0.105-g7133013.tar.gz"
+    sha256 "13b138d35ef668224beb6797b1b44cc5e2ced6469725d7545d4739d87cd9dbb2"
+    url "https://github.com/dapplo/StripWolf/releases/download/#{version}/StripWolf-macOS-arm64-v1.0.116-gdedc951.tar.gz"
   end
 
   name "StripWolf"
